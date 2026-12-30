@@ -1,3 +1,7 @@
+> **Lab demonstration — not production.** Sample delivery dashboard; no real aircraft or flight control. API-dependent demonstration: frontend uses its own backend for populated features. Not an offline product. Original conceptual claims and benchmark figures below are unverified. [Engineering audit and limitations](docs/LABS_AUDIT.md).
+
+**Frontend local preview:** `cd code/frontend && npm install && npm run dev` (sample data only).
+
 # SkyPath - Autonomous Drone Flight Path Optimization
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
